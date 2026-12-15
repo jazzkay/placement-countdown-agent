@@ -1,5 +1,5 @@
 ---
-title: First Agent Template
+title: Placement Countdown Agent
 emoji: ⚡
 colorFrom: pink
 colorTo: yellow
